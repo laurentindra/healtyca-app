@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1056471493554",
+    "project_id": "healtyca-cbb82",
+    "storage_bucket": "healtyca-cbb82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056471493554:android:aa0858da96c5eb388792ab",
+        "android_client_info": {
+          "package_name": "com.example.healtyca_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzHw2qR46dVn8iHiMux8LHiuIp8U4QVpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
